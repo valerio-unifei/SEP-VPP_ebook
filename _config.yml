@@ -1,5 +1,5 @@
-title: "Sistemas Elétricos de Potência"
-description: "Dos Fundamentos Clássicos às Usinas Virtuais (VPP) — Carlos Henrique Valério de Moraes & Zulmar Soares Machado Jr (UNIFEI)"
+title: "SEP: do Clássico à Usina Virtual"
+description: "Sistemas Elétricos de Potência: do Clássico à Usina Virtual (VPP) — Carlos Henrique Valério de Moraes & Zulmar Soares Machado Jr (UNIFEI)"
 remote_theme: just-the-docs/just-the-docs
 
 search_enabled: true
@@ -11,7 +11,7 @@ aux_links:
   "UNIFEI":
     - "https://unifei.edu.br"
 
-footer_content: "Sistemas Elétricos de Potência: Dos Fundamentos Clássicos às Usinas Virtuais (VPP) — Carlos Henrique Valério de Moraes & Zulmar Soares Machado Jr (UNIFEI)."
+footer_content: "Sistemas Elétricos de Potência: do Clássico à Usina Virtual (VPP) — Carlos Henrique Valério de Moraes & Zulmar Soares Machado Jr (UNIFEI)."
 
 mermaid:
   version: "10.6.1"
