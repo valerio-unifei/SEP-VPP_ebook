@@ -10,6 +10,8 @@ color_scheme: light
 aux_links:
   "UNIFEI":
     - "https://unifei.edu.br"
+  "GitHub eBook":
+    - "https://github.com/valerio-unifei/SEP-VPP_ebook"
 
 footer_content: "Sistemas Elétricos de Potência: do Clássico à Usina Virtual (VPP) — Carlos Henrique Valério de Moraes & Zulmar Soares Machado Jr (UNIFEI)."
 
