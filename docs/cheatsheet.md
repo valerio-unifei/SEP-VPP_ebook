@@ -21,7 +21,7 @@ has_children: false
 - **Equação de oscilação:** $\frac{2H}{\omega_s}\frac{d^2\delta}{dt^2} = P_m - P_e - D\frac{d\delta}{dt}$.
 - **Autovalor:** $\lambda = \sigma \pm j\omega_d$, $\quad f = \frac{\omega_d}{2\pi}$, $\quad \zeta = \frac{-\sigma}{\sqrt{\sigma^2+\omega_d^2}}$.
 - **Estatismo (*droop*):** $\Delta P_m = -\frac{1}{R}\Delta f$.
-- **RoCoF inicial:** $\left.\frac{df}{dt}\right|_{0^+} = \frac{\Delta P}{2 H_{\text{sys}} S_{\text{sys}}}\,f_n$.
+- **RoCoF inicial:** $\left.\frac{df}{dt}\right|_{0^+} = \frac{f_n}{2 H_{\text{sys}} S_{\text{sys}}}\left(P_m-P_e\right)\ [\text{Hz/s}]$, com $\left(P_m-P_e\right)$ em MW e $S_{\text{sys}}$ em MVA.
 - **Nariz da curva P–V:** $P_{\max} = \frac{E^2}{2X}(\sqrt{1+\tan^2\phi}-\tan\phi)$.
 
 ## Geração e Conversão (Cap. 5, 6, 7 & 8)
